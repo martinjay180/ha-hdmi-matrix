@@ -1,0 +1,18 @@
+route_all:
+  name: Route all outputs
+  description: Set the eight HDMI outputs in physical order using eight digits (1–8).
+  fields:
+    device_id:
+      name: HDMI matrix
+      description: The matrix device to control.
+      required: true
+      selector:
+        device:
+          integration: hdmi_matrix
+    routing:
+      name: Routing
+      description: Eight digits; each digit identifies the input for the corresponding output.
+      required: true
+      example: "11112222"
+      selector:
+        text:

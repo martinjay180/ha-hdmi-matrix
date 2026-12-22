@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect HDMI matrix",
+        "description": "Choose 0-based state indexing initially. Setup only reads the matrix; it does not change routing.",
+        "data": {
+          "name": "Device name",
+          "host": "Hostname or IP address",
+          "poll_interval": "Polling interval (seconds)",
+          "state_index": "State indexing (0 or 1)",
+          "mixed_bulk": "Enable experimental mixed PORTAll routing"
+        }
+      }
+    },
+    "error": {
+      "invalid_settings": "Enter a valid address and distinct, non-empty names.",
+      "cannot_connect": "Could not read a complete matrix response. Check the address, network and state indexing.",
+      "different_device": "The address belongs to a different matrix (MAC mismatch)."
+    },
+    "abort": {
+      "already_configured": "This matrix is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "HDMI matrix settings",
+        "description": "Names follow physical port order. Leave experimental mixed PORTAll off until you have verified it on your hardware.",
+        "data": {
+          "host": "Hostname or IP address",
+          "poll_interval": "Polling interval (seconds)",
+          "state_index": "State indexing (0 or 1)",
+          "mixed_bulk": "Enable experimental mixed PORTAll routing",
+          "input_1": "Input 1 name",
+          "input_2": "Input 2 name",
+          "input_3": "Input 3 name",
+          "input_4": "Input 4 name",
+          "input_5": "Input 5 name",
+          "input_6": "Input 6 name",
+          "input_7": "Input 7 name",
+          "input_8": "Input 8 name",
+          "output_1": "Output 1 name",
+          "output_2": "Output 2 name",
+          "output_3": "Output 3 name",
+          "output_4": "Output 4 name",
+          "output_5": "Output 5 name",
+          "output_6": "Output 6 name",
+          "output_7": "Output 7 name",
+          "output_8": "Output 8 name"
+        }
+      }
+    },
+    "error": {
+      "invalid_settings": "Enter a valid address and distinct, non-empty names.",
+      "cannot_connect": "Could not read a complete matrix response. Check the address, network and state indexing.",
+      "different_device": "The address belongs to a different matrix (MAC mismatch)."
+    }
+  }
+}
